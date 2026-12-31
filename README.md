@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="FramePack 2026 logo" width="96"></p>
 <h1 align="center">FramePack 2026</h1>
 <p align="center">Next-frame video diffusion that packs frame context to a constant length, so a 13B model makes a 60-second 30fps clip on 6 GB of VRAM</p>
+<p align="center"><b>FramePack 2026 F1 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -184,6 +185,14 @@ The README cites Frame Context Packing and Drift Prevention in Next-Frame-Predic
 Both are from the repository README. The first is the Gradio interface screenshot the README places under the GUI heading, showing an image slot, the prompt box, the Quick List, the Start and End Generation buttons, the TeaCache checkbox, seed 31337, Total Video Length at 5 seconds, Steps at 100 and Distilled CFG Scale. The second is the settings screenshot the README uses in its Image-to-1-minute section, the same window with Total Video Length set to 60.
 
 </details>
+
+<details>
+<summary>Where can I download FramePack 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the FramePack 2026 F1 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: framepack 2026 free download, framepack 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
