@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_framepack-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_framepack-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 FramePack is the official desktop code and reference implementation from Lvmin Zhang (lllyasviel) for the paper Frame Context Packing and Drift Prevention in Next-Frame-Prediction Video Diffusion Models, listed in the README as a NeurIPS 2025 paper and on arXiv as 2504.12626. The repository at github.com/lllyasviel/FramePack was created on 12 April 2025 and on 30 December 2026 showed 17,625 stars, 1,809 forks, 504 open issues, no archive flag and a last push on 16 October 2025. The LICENSE file is Apache License 2.0. On Hugging Face the original checkpoint lllyasviel/FramePackI2V_HY lists 424,363 downloads and 138 likes, while the F1 checkpoint lllyasviel/FramePack_F1_I2V_HY_20250503 lists 110,436 downloads and 50 likes.
@@ -27,7 +27,7 @@ Windows users get a one-click package from the releases tab, framepack_cu126_tor
 ![FramePack interface configured for a one-minute clip with Total Video Length set to 60 seconds and the prompt about a girl dancing gracefully](screenshots/framepack-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_framepack-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_framepack-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -199,7 +199,7 @@ Use the download button on this page — it opens the FramePack 2026 F1 offline 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_framepack-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_framepack-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
